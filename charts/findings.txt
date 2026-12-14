@@ -1,0 +1,26 @@
+OVERALL
+- blitz: 208 games, 6711 moves, 12.2 blunders per 100 moves, average centipawn loss 92.
+- rapid: 170 games, 5534 moves, 11.2 blunders per 100 moves, average centipawn loss 80.
+
+TIME PRESSURE
+- By clock remaining: blunder rate is highest at '0-10%' (14.6 per 100 moves) and lowest at '10-25%' (10.4).
+- By time spent on a move: blunder rate is highest at '10-30s' (24.0 per 100 moves) and lowest at '<1s' (5.8).
+
+WHERE THE BLUNDERS HAPPEN
+- By game phase: blunder rate is highest at 'middlegame' (15.3 per 100 moves) and lowest at 'endgame' (8.2).
+- By piece moved: blunder rate is highest at 'queen' (15.0 per 100 moves) and lowest at 'king' (8.0).
+
+WINNING POSITIONS
+- By position status: blunder rate is highest at 'winning' (17.2 per 100 moves) and lowest at 'equal' (8.6).
+- In 289 games he reached a winning position (eval +3 or better at some point). He went on to win 59%, draw 6% and lose 36% of them.
+
+PROGRESS OVER TIME
+- Chart covers 12 month/time-control points. Look for whether the line trends down as he plays more.
+
+OPENINGS
+- Best of his common openings: white Kings Pawn (64% over 18 games). Worst: white Giuoco Piano (38% over 17 games).
+
+CAVEATS
+- Blunder = a move losing 200+ centipawns per Stockfish at depth 12; evals capped at +/-1000.
+- Categories with fewer than 100 moves are left out, so differences between close bars may be noise.
+- Opening names are shortened to their first two words, so variations are grouped together.
