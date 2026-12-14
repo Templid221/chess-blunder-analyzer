@@ -1,0 +1,37 @@
+HOW HIS WINNING POSITIONS SLIP AWAY
+- He reached a clearly winning position (+3 or better) in 289 games and did not win 119 of them (41%).
+  Results of those 119: 103 loss, 16 draw.
+
+Most common ways it happened:
+- Other big mistake: 55 games (46%)
+- Hung a piece: 29 games (24%)
+- Missed a capture or tactic: 25 games (21%)
+- Allowed checkmate: 6 games (5%)
+- Lost on time while winning: 2 games (2%)
+- Drew while still better: 1 games (1%)
+- Missed a mate: 1 games (1%)
+
+At the turning-point move itself (n=116 games):
+- By phase: middlegame 62%, endgame 26%, opening 12%
+- By piece moved: rook 22%, pawn 21%, queen 19%, king 15%
+- Median time he spent on that move: 2.9s; 16% of the time he thought 10s or more.
+- 16% of these moves came with under a quarter of his starting clock left.
+
+Also review these 2 games lost on time while winning (clock management):
+- https://www.chess.com/game/live/172902963454
+- https://www.chess.com/game/live/188755071186
+
+Games to review first (biggest single throws):
+- https://www.chess.com/game/live/172631480188  move 24: played Ke8, best was exd4+ (Hung a piece)
+- https://www.chess.com/game/live/184629402524  move 11: played Qxg3, best was Qxf2 (Other big mistake)
+- https://www.chess.com/game/live/172260174130  move 10: played Nd4, best was Nh5 (Allowed checkmate)
+- https://www.chess.com/game/live/173567314840  move 34: played Rb6, best was Re1 (Other big mistake)
+- https://www.chess.com/game/live/173914318810  move 23: played Bc4, best was Qxb7 (Hung a piece)
+- https://www.chess.com/game/live/170302351076  move 41: played Kc3, best was Qxd1 (Missed a capture or tactic)
+- https://www.chess.com/game/live/172314681648  move 11: played Bb5, best was Nxg5 (Missed a capture or tactic)
+- https://www.chess.com/game/live/173583719064  move 18: played Qxd6, best was Nxd6 (Other big mistake)
+
+CAVEATS
+- 'Winning' = Stockfish eval of +3 or better at depth 12; 'turning point' = his biggest single drop between the last time he was winning and the moment the advantage was gone.
+- 'Hung a piece' and 'Allowed checkmate' use the opponent's actual next move, so a blunder the opponent didn't punish immediately shows up as 'Other big mistake'.
+- With a few dozen games per category, treat the percentages as rough.

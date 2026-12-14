@@ -15,7 +15,10 @@ WINNING POSITIONS
 - In 289 games he reached a winning position (eval +3 or better at some point). He went on to win 59%, draw 6% and lose 36% of them.
 
 PROGRESS OVER TIME
-- Chart covers 12 month/time-control points. Look for whether the line trends down as he plays more.
+- blitz: blunder rate went from 10.5 (2023-07) to 8.3 (2026-12), a change of -2.2 that is within the noise, so not clearly a change.
+  blitz rating (monthly average): 905 (2023-03) to 1045 (2026-12).
+- rapid: blunder rate went from 17.0 (2023-01) to 12.1 (2026-09), a change of -4.9 that is within the noise, so not clearly a change.
+  rapid rating (monthly average): 727 (2023-01) to 750 (2026-09).
 
 OPENINGS
 - Best of his common openings: white Kings Pawn (64% over 18 games). Worst: white Giuoco Piano (38% over 17 games).

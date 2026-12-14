@@ -1,0 +1,120 @@
+url,time_class,color,result,end_reason,category,move_number,phase,piece,san,best_move_san,eval_before,eval_after,cp_loss,clock_left,time_spent,clock_frac
+https://www.chess.com/game/live/66523207741,rapid,white,loss,checkmated,Hung a piece,11,middlegame,king,O-O,Bxe7,677,27,650,543.3,2.5,0.9055
+https://www.chess.com/game/live/66540065473,rapid,black,loss,checkmated,Hung a piece,12,middlegame,pawn,dxc3,Qa5,637,-12,649,545.0,2.3,0.9083333333333333
+https://www.chess.com/game/live/68531515203,rapid,white,loss,checkmated,Missed a capture or tactic,14,middlegame,knight,Nf1,Nxe4,571,-1000,1571,471.2,11.7,0.7853333333333333
+https://www.chess.com/game/live/70511021844,blitz,white,draw,repetition,Other big mistake,47,endgame,rook,Rbc1,f4,806,0,806,113.6,0.1,0.37866666666666665
+https://www.chess.com/game/live/77419926731,rapid,black,loss,checkmated,Allowed checkmate,22,middlegame,pawn,c6,Qxb5,467,-1000,1467,441.8,11.6,0.7363333333333334
+https://www.chess.com/game/live/77420465827,rapid,white,loss,resigned,Hung a piece,8,opening,knight,Nxe5,hxg4,769,-488,1257,529.6,46.6,0.8826666666666667
+https://www.chess.com/game/live/79416643225,rapid,black,loss,checkmated,Other big mistake,32,endgame,queen,Qe5,Qg8,572,-825,1397,410.6,17.1,0.6843333333333333
+https://www.chess.com/game/live/79934456253,blitz,white,loss,checkmated,Other big mistake,10,opening,pawn,d3,e5,459,44,415,283.4,4.1,0.9446666666666665
+https://www.chess.com/game/live/79934946893,blitz,black,loss,checkmated,Hung a piece,16,middlegame,bishop,Bxf3,Qf6,582,118,464,255.0,1.3,0.85
+https://www.chess.com/game/live/80023205887,blitz,black,draw,stalemate,Hung a piece,27,middlegame,queen,Qd1,Re3,955,-525,1480,204.0,7.3,0.68
+https://www.chess.com/game/live/83031623821,blitz,white,loss,timeout,Hung a piece,29,middlegame,knight,Nf5,Kf1,557,-5,562,109.2,8.7,0.6066666666666667
+https://www.chess.com/game/live/83806772345,blitz,white,loss,checkmated,Hung a piece,38,endgame,rook,Rf1,Qc7,888,-483,1371,4.7,0.1,0.026111111111111113
+https://www.chess.com/game/live/83807322645,blitz,black,loss,checkmated,Other big mistake,25,middlegame,pawn,h5+,h6,565,73,492,137.0,2.5,0.7611111111111111
+https://www.chess.com/game/live/83808012907,blitz,white,draw,stalemate,Other big mistake,13,middlegame,pawn,b4,e5,656,108,548,164.2,4.2,0.9122222222222222
+https://www.chess.com/game/live/170301973528,blitz,white,draw,timevsinsufficient,Drew while still better,63,endgame,rook,Rdc4,g4,1000,1000,0,0.1,0.4,0.0003333333333333334
+https://www.chess.com/game/live/170302170662,blitz,black,draw,stalemate,Other big mistake,84,endgame,pawn,b3,Qf6+,1000,0,1000,41.9,0.1,0.13966666666666666
+https://www.chess.com/game/live/170302351076,blitz,white,loss,timeout,Missed a capture or tactic,41,endgame,king,Kc3,Qxd1,777,-1000,1777,0.1,1.9,0.0003333333333333334
+https://www.chess.com/game/live/170302876622,blitz,white,loss,checkmated,Allowed checkmate,16,middlegame,bishop,Bxg5,Be3,574,-1000,1574,164.0,1.7,0.5466666666666666
+https://www.chess.com/game/live/170302953538,blitz,black,loss,checkmated,Missed a capture or tactic,11,middlegame,bishop,Bd3,Bxf2+,472,-258,730,187.7,10.4,0.6256666666666666
+https://www.chess.com/game/live/171629139098,blitz,black,loss,checkmated,Other big mistake,33,endgame,king,Kg7,Rd8,567,151,416,52.3,1.5,0.29055555555555557
+https://www.chess.com/game/live/171629283132,blitz,black,draw,stalemate,Other big mistake,72,endgame,pawn,a2,b2+,1000,0,1000,6.9,0.2,0.03833333333333334
+https://www.chess.com/game/live/171629494794,blitz,black,loss,checkmated,Other big mistake,25,middlegame,knight,Ng4+,Re2+,648,-23,671,71.0,2.6,0.39444444444444443
+https://www.chess.com/game/live/172259181914,blitz,black,loss,checkmated,Other big mistake,23,middlegame,rook,Rh3,Ke7,409,-680,1089,62.1,2.4,0.34500000000000003
+https://www.chess.com/game/live/172259607408,blitz,white,loss,checkmated,Missed a capture or tactic,27,middlegame,queen,Qd3,Qxa5,909,-82,991,66.8,1.8,0.3711111111111111
+https://www.chess.com/game/live/172260174130,blitz,black,loss,checkmated,Allowed checkmate,10,opening,knight,Nd4,Nh5,994,-1000,1994,166.7,7.2,0.926111111111111
+https://www.chess.com/game/live/172260215962,blitz,white,loss,resigned,Other big mistake,21,middlegame,rook,Rxg8,Bg4,746,-725,1471,178.5,1.4,0.9916666666666667
+https://www.chess.com/game/live/172260320734,blitz,black,loss,resigned,Hung a piece,4,opening,pawn,g6,Ng6,545,-630,1175,182.9,3.2,1.0161111111111112
+https://www.chess.com/game/live/172314603744,blitz,black,loss,checkmated,Allowed checkmate,47,endgame,king,Kc7,exd5,495,-1000,1495,65.9,2.2,0.36611111111111116
+https://www.chess.com/game/live/172314681648,blitz,white,loss,resigned,Missed a capture or tactic,11,middlegame,bishop,Bb5,Nxg5,963,-758,1721,153.9,6.9,0.855
+https://www.chess.com/game/live/172314709402,blitz,black,loss,resigned,Other big mistake,17,middlegame,pawn,a4,Ng8,376,79,297,141.4,9.2,0.7855555555555556
+https://www.chess.com/game/live/172588669106,blitz,black,loss,resigned,Other big mistake,15,middlegame,pawn,g6,Qe8,515,0,515,126.6,16.2,0.7033333333333333
+https://www.chess.com/game/live/172588838128,blitz,white,loss,checkmated,Other big mistake,10,opening,bishop,Bxe4,Bxc6+,594,-107,701,144.3,2.0,0.8016666666666667
+https://www.chess.com/game/live/172588878332,blitz,black,loss,checkmated,Missed a capture or tactic,22,middlegame,rook,Rg2+,Rxc7,707,-231,938,111.1,1.6,0.6172222222222222
+https://www.chess.com/game/live/172589019168,blitz,black,loss,checkmated,Hung a piece,30,middlegame,knight,Nxe2,Qg4,741,-692,1433,88.0,1.4,0.4888888888888889
+https://www.chess.com/game/live/172589120418,blitz,white,loss,timeout,Hung a piece,31,endgame,king,Ka7,Nc7,350,-32,382,40.0,2.0,0.2222222222222222
+https://www.chess.com/game/live/172589256532,blitz,black,loss,checkmated,Other big mistake,15,middlegame,knight,Ne2+,Qf7,422,77,345,113.5,3.1,0.6305555555555555
+https://www.chess.com/game/live/172631480188,blitz,black,loss,checkmated,Hung a piece,24,middlegame,king,Ke8,exd4+,1000,-1000,2000,17.8,13.1,0.09888888888888889
+https://www.chess.com/game/live/172631681864,blitz,black,loss,timeout,Other big mistake,6,opening,king,Ke8,Kf8,321,100,221,171.9,1.2,0.9550000000000001
+https://www.chess.com/game/live/172856203508,blitz,black,loss,checkmated,Missed a capture or tactic,8,opening,bishop,Be7,Bxb3,870,-471,1341,168.0,0.4,0.9333333333333333
+https://www.chess.com/game/live/172856267946,blitz,white,loss,checkmated,Missed a capture or tactic,11,middlegame,pawn,a3,Nxd5,634,-517,1151,160.8,0.9,0.8933333333333334
+https://www.chess.com/game/live/172856337884,blitz,black,loss,checkmated,Other big mistake,26,middlegame,knight,Na5,Rg7,441,21,420,135.0,3.0,0.75
+https://www.chess.com/game/live/172860342194,blitz,white,draw,stalemate,Other big mistake,29,middlegame,queen,Qxh6,Kxh1,593,-92,685,97.4,7.5,0.5411111111111111
+https://www.chess.com/game/live/172861808710,blitz,black,loss,resigned,Hung a piece,18,middlegame,king,Kg7,a5,294,-556,850,141.8,0.7,0.7877777777777778
+https://www.chess.com/game/live/172862030002,blitz,black,loss,resigned,Missed a capture or tactic,41,endgame,king,Kf6,Bxe8,634,-509,1143,44.3,1.5,0.24611111111111109
+https://www.chess.com/game/live/172862170218,blitz,white,draw,insufficient,Other big mistake,54,endgame,king,Ke2,Kf3,661,109,552,39.7,1.8,0.22055555555555556
+https://www.chess.com/game/live/172901939128,blitz,white,loss,checkmated,Other big mistake,24,middlegame,rook,Rxd6,Qc6,209,-814,1023,11.8,0.4,0.06555555555555556
+https://www.chess.com/game/live/172902372242,blitz,black,loss,checkmated,Allowed checkmate,23,middlegame,rook,Rxb2,Qf5,590,-1000,1590,114.7,4.4,0.6372222222222222
+https://www.chess.com/game/live/172902963454,blitz,black,loss,timeout,Lost on time while winning,54,endgame,king,Kd8,Kd7,756,701,55,0.6,0.1,0.003333333333333333
+https://www.chess.com/game/live/172903166872,blitz,white,loss,checkmated,Missed a capture or tactic,17,middlegame,queen,Qe2,Qxh7,477,-590,1067,123.4,19.5,0.6855555555555556
+https://www.chess.com/game/live/173090950452,blitz,white,loss,resigned,Hung a piece,38,endgame,pawn,b3+,Nf5,718,-19,737,70.4,14.2,0.39111111111111113
+https://www.chess.com/game/live/173344715212,rapid,black,loss,checkmated,Hung a piece,37,endgame,rook,Rxf3,Ra2,517,-615,1132,484.0,1.6,0.8066666666666666
+https://www.chess.com/game/live/173345444148,rapid,white,loss,resigned,Hung a piece,38,endgame,rook,Re6,Bxd4,713,277,436,257.0,25.3,0.42833333333333334
+https://www.chess.com/game/live/173379110096,rapid,white,draw,insufficient,Other big mistake,33,endgame,rook,Rb8,Rd2,234,22,212,478.1,2.6,0.7968333333333334
+https://www.chess.com/game/live/173385057452,rapid,black,loss,checkmated,Hung a piece,24,middlegame,rook,Rxc1,Rc4,306,76,230,417.8,4.2,0.6963333333333334
+https://www.chess.com/game/live/173428146668,rapid,white,loss,resigned,Other big mistake,23,middlegame,rook,Re1,c6,398,33,365,499.3,1.3,0.8321666666666667
+https://www.chess.com/game/live/173484308398,rapid,black,loss,resigned,Hung a piece,33,endgame,bishop,Bd2,Rxd3,396,-500,896,430.5,11.1,0.7175
+https://www.chess.com/game/live/173567122816,blitz,black,loss,resigned,Other big mistake,12,middlegame,pawn,f6,Nb4,566,-15,581,146.5,8.8,0.8138888888888889
+https://www.chess.com/game/live/173567314840,blitz,white,loss,checkmated,Other big mistake,34,endgame,rook,Rb6,Re1,860,-1000,1860,42.5,2.0,0.2361111111111111
+https://www.chess.com/game/live/173567786758,blitz,white,draw,repetition,Missed a capture or tactic,25,middlegame,queen,Qe5+,Qxg4,522,-105,627,83.2,0.4,0.46222222222222226
+https://www.chess.com/game/live/173580183620,rapid,black,loss,resigned,Missed a capture or tactic,8,opening,bishop,Bg5,Nxf2,343,-721,1064,562.6,6.9,0.9376666666666668
+https://www.chess.com/game/live/173580313446,rapid,black,loss,checkmated,Other big mistake,57,endgame,pawn,h5,Kg3,694,-382,1076,445.9,12.7,0.7431666666666666
+https://www.chess.com/game/live/173580528594,rapid,white,loss,resigned,Other big mistake,7,opening,queen,Qf3,d4,279,115,164,586.5,4.2,0.9775
+https://www.chess.com/game/live/173583719064,rapid,black,loss,resigned,Other big mistake,18,middlegame,queen,Qxd6,Nxd6,697,-1000,1697,487.0,7.0,0.8116666666666666
+https://www.chess.com/game/live/173630404652,rapid,white,loss,resigned,Other big mistake,24,middlegame,rook,Re1+,f4,388,38,350,492.4,5.6,0.8206666666666667
+https://www.chess.com/game/live/173631231962,rapid,black,loss,resigned,Other big mistake,17,middlegame,rook,Rh8,g6,643,254,389,518.2,2.3,0.8636666666666667
+https://www.chess.com/game/live/173727114776,rapid,white,loss,checkmated,Other big mistake,22,middlegame,queen,Qe5,Rd1,480,-1000,1480,450.2,48.8,0.7503333333333333
+https://www.chess.com/game/live/173899296082,rapid,white,loss,checkmated,Other big mistake,22,middlegame,knight,Nc3,Rda1,524,-590,1114,379.8,3.6,0.633
+https://www.chess.com/game/live/173910916836,rapid,white,loss,resigned,Missed a capture or tactic,11,middlegame,queen,Qe3,Qxf6,475,-18,493,557.8,23.6,0.9296666666666666
+https://www.chess.com/game/live/173913794882,blitz,white,loss,resigned,Other big mistake,13,middlegame,bishop,Bc4,Nc7+,667,167,500,152.6,3.8,0.8477777777777777
+https://www.chess.com/game/live/173913980320,blitz,white,loss,timeout,Missed a capture or tactic,33,endgame,knight,Ne2,Nxd3,684,-668,1352,62.6,3.4,0.3477777777777778
+https://www.chess.com/game/live/173914147014,blitz,white,loss,resigned,Other big mistake,13,middlegame,pawn,b4,Kg1,611,0,611,147.4,6.7,0.8188888888888889
+https://www.chess.com/game/live/173914318810,blitz,black,loss,resigned,Hung a piece,23,middlegame,bishop,Bc4,Qxb7,914,-866,1780,90.2,0.6,0.5011111111111112
+https://www.chess.com/game/live/173914720096,blitz,black,loss,checkmated,Hung a piece,15,middlegame,queen,Qxf3,Re8,684,-349,1033,162.2,1.0,0.9011111111111111
+https://www.chess.com/game/live/174010577154,rapid,black,draw,stalemate,Missed a capture or tactic,42,endgame,knight,Nf3,Rxh2+,452,-50,502,145.0,1.5,0.24166666666666667
+https://www.chess.com/game/live/174057195490,rapid,black,loss,resigned,Other big mistake,21,middlegame,pawn,h5,Qh3,1000,-419,1419,429.2,7.0,0.7153333333333333
+https://www.chess.com/game/live/174060499272,blitz,white,loss,checkmated,Missed a capture or tactic,10,opening,king,Ke1,Bxf4,692,-25,717,155.3,2.2,0.8627777777777779
+https://www.chess.com/game/live/174105504556,rapid,black,loss,resigned,Other big mistake,22,middlegame,pawn,exf3,Bc3,690,57,633,535.8,2.9,0.8929999999999999
+https://www.chess.com/game/live/174146987262,rapid,black,loss,resigned,Hung a piece,18,middlegame,queen,Qxa2+,Be6,799,-753,1552,476.9,4.6,0.7948333333333333
+https://www.chess.com/game/live/174149173410,rapid,black,loss,resigned,Missed a capture or tactic,25,middlegame,rook,Rfe8,Bxa1,591,-517,1108,459.1,13.0,0.7651666666666667
+https://www.chess.com/game/live/174152355782,rapid,black,draw,stalemate,Hung a piece,16,middlegame,knight,Ng6,Nb6,589,-613,1202,526.3,6.9,0.8771666666666665
+https://www.chess.com/game/live/174152819942,rapid,black,draw,stalemate,Other big mistake,46,endgame,rook,Re2,Qc5,1000,0,1000,411.4,0.1,0.6856666666666666
+https://www.chess.com/game/live/174182727184,rapid,white,loss,checkmated,Other big mistake,19,middlegame,queen,Qxe5,Bxf4,655,-864,1519,466.5,14.3,0.7775
+https://www.chess.com/game/live/174183115734,rapid,black,loss,resigned,Missed a capture or tactic,27,middlegame,pawn,c5,Rxa3,307,91,216,457.5,2.1,0.7625
+https://www.chess.com/game/live/174183626988,rapid,white,loss,resigned,Missed a capture or tactic,21,middlegame,pawn,b4,Qxb7,609,-161,770,493.2,9.0,0.822
+https://www.chess.com/game/live/174184446758,rapid,black,loss,resigned,Other big mistake,50,endgame,rook,Rb3+,Rg2+,603,0,603,396.6,2.6,0.661
+https://www.chess.com/game/live/174251307978,blitz,white,loss,checkmated,Allowed checkmate,30,middlegame,king,Kc2,Qf1,441,-1000,1441,13.6,1.9,0.07555555555555556
+https://www.chess.com/game/live/174251418592,blitz,black,loss,resigned,Other big mistake,27,middlegame,pawn,dxc4,Kb4,345,-616,961,71.3,1.3,0.3961111111111111
+https://www.chess.com/game/live/174281020296,rapid,black,loss,resigned,Other big mistake,30,middlegame,pawn,f6,b3,136,-198,334,437.4,3.3,0.729
+https://www.chess.com/game/live/174297645532,rapid,white,loss,resigned,Missed a capture or tactic,9,opening,pawn,e5,Nxf7,637,-208,845,549.5,3.3,0.9158333333333334
+https://www.chess.com/game/live/174391820908,rapid,white,loss,resigned,Hung a piece,26,middlegame,queen,Qxa7,Bxc2,810,-415,1225,121.3,19.9,0.20216666666666666
+https://www.chess.com/game/live/174393169682,rapid,white,loss,resigned,Other big mistake,22,middlegame,king,Kf2,Qg6+,386,-426,812,470.6,7.0,0.7843333333333333
+https://www.chess.com/game/live/174393535268,rapid,black,loss,timeout,Other big mistake,18,middlegame,bishop,Bd6,c6,309,-342,651,478.3,7.8,0.7971666666666667
+https://www.chess.com/game/live/174470459672,rapid,white,loss,resigned,Hung a piece,18,middlegame,rook,Rxd6,Bg8,751,-71,822,510.8,3.1,0.8513333333333334
+https://www.chess.com/game/live/180026306342,blitz,black,draw,insufficient,Hung a piece,37,endgame,king,Kf5,Ra4,467,-25,492,120.4,2.9,0.6688888888888889
+https://www.chess.com/game/live/180026541678,blitz,white,loss,timeout,Missed a capture or tactic,31,endgame,rook,Ra7+,Bxb6,497,-9,506,55.0,1.9,0.3055555555555556
+https://www.chess.com/game/live/180026670928,blitz,black,loss,checkmated,Other big mistake,12,middlegame,pawn,e4,Kg8,485,-552,1037,162.2,2.4,0.9011111111111111
+https://www.chess.com/game/live/180026816046,blitz,black,loss,checkmated,Other big mistake,26,middlegame,king,Kb5,Ka5,391,-344,735,77.8,4.5,0.43222222222222223
+https://www.chess.com/game/live/180026918850,blitz,black,loss,timeout,Hung a piece,37,endgame,rook,Ra4+,Ra1,730,12,718,58.1,1.3,0.3227777777777778
+https://www.chess.com/game/live/183968573564,rapid,black,loss,resigned,Other big mistake,27,middlegame,rook,Rb4+,Qc2+,602,-1000,1602,269.9,4.9,0.4498333333333333
+https://www.chess.com/game/live/184384100366,rapid,black,loss,checkmated,Other big mistake,21,middlegame,knight,Nd7,Bd7,267,16,251,418.9,35.0,0.6981666666666666
+https://www.chess.com/game/live/184583542102,rapid,black,draw,stalemate,Missed a mate,69,endgame,queen,Qg6,Qg7#,1000,0,1000,295.4,0.2,0.4923333333333333
+https://www.chess.com/game/live/184628416494,blitz,white,loss,checkmated,Other big mistake,19,middlegame,queen,Qd5+,Bd2,525,-185,710,112.3,11.4,0.6238888888888888
+https://www.chess.com/game/live/184628940950,blitz,white,loss,checkmated,Hung a piece,27,middlegame,queen,Qxb5,Qf7+,790,-106,896,120.0,3.2,0.6666666666666666
+https://www.chess.com/game/live/184629402524,blitz,black,loss,checkmated,Other big mistake,11,middlegame,queen,Qxg3,Qxf2,1000,-1000,2000,174.3,2.1,0.9683333333333334
+https://www.chess.com/game/live/184660156554,blitz,black,loss,timeout,Missed a capture or tactic,38,endgame,pawn,b5+,Bxe6,615,-6,621,13.1,0.1,0.07277777777777777
+https://www.chess.com/game/live/184684713148,blitz,black,loss,timeout,Hung a piece,24,middlegame,queen,Qg5,Nxe3,1000,-215,1215,89.4,5.0,0.4966666666666667
+https://www.chess.com/game/live/184763913236,blitz,white,loss,resigned,Missed a capture or tactic,23,middlegame,rook,Rd1,Qxa8+,735,-365,1100,24.9,0.4,0.13833333333333334
+https://www.chess.com/game/live/185088744614,blitz,black,loss,checkmated,Other big mistake,36,endgame,king,Kf8,a5,722,24,698,14.6,0.3,0.0811111111111111
+https://www.chess.com/game/live/185089069592,blitz,white,loss,resigned,Other big mistake,6,opening,knight,Nc3,e5,370,74,296,175.9,0.5,0.9772222222222222
+https://www.chess.com/game/live/185095123772,blitz,white,loss,timeout,Hung a piece,55,endgame,queen,Qxb1+,Qa4+,613,41,572,4.0,0.7,0.022222222222222223
+https://www.chess.com/game/live/185136531880,blitz,black,loss,resigned,Missed a capture or tactic,15,middlegame,rook,Rb8,Qxb7,546,-247,793,151.7,2.6,0.8427777777777777
+https://www.chess.com/game/live/185137079492,blitz,black,loss,resigned,Other big mistake,24,middlegame,bishop,Bb8,Bb6,590,43,547,103.5,3.7,0.575
+https://www.chess.com/game/live/185169967070,blitz,black,draw,repetition,Other big mistake,24,middlegame,bishop,Bxa3,Bd4,524,0,524,98.3,0.7,0.5461111111111111
+https://www.chess.com/game/live/185189990332,blitz,black,loss,checkmated,Missed a capture or tactic,19,middlegame,rook,Rg6,Nxg3,771,-475,1246,130.7,3.5,0.726111111111111
+https://www.chess.com/game/live/185192102504,blitz,white,loss,resigned,Other big mistake,13,middlegame,queen,Qb1,Rb1,571,-412,983,145.6,1.7,0.8088888888888889
+https://www.chess.com/game/live/185241760352,blitz,black,loss,timeout,Other big mistake,35,endgame,rook,Ra8,Nd3+,350,-714,1064,30.1,4.0,0.16722222222222222
+https://www.chess.com/game/live/188754932756,blitz,black,loss,checkmated,Other big mistake,7,opening,king,Kxf7,Qe7+,641,-98,739,170.0,1.2,0.9444444444444444
+https://www.chess.com/game/live/188755071186,blitz,white,loss,timeout,Lost on time while winning,45,endgame,king,Kxe4,Kxe4,481,500,0,0.1,0.8,0.0005555555555555556
+https://www.chess.com/game/live/188755455100,blitz,white,loss,timeout,Hung a piece,6,opening,queen,Qxa6,Qe2,565,-809,1374,173.1,1.0,0.9616666666666667
