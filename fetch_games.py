@@ -4,7 +4,7 @@ Download every public game for a Chess.com user, tag each game by time
 control, and save a clean table (data/games.csv) plus all PGNs (data/games.pgn).
 
 Usage:
-    python fetch_games.py YOUR_CHESSCOM_USERNAME
+    python fetch_games.py SR011
 
 Raw monthly downloads are cached in data/raw/, so re-running is fast.
 """
@@ -20,7 +20,7 @@ import pandas as pd
 import requests
 
 # Chess.com asks API users to identify themselves. Put your own email here.
-HEADERS = {"User-Agent": "chess-blunder-analyzer (student project; contact: YOUR_EMAIL@example.com)"}
+HEADERS = {"User-Agent": "chess-blunder-analyzer (student project; contact: sridhar.rajasekar11@gmail.com)"}
 
 DATA_DIR = Path("data")
 RAW_DIR = DATA_DIR / "raw"
