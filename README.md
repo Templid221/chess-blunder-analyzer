@@ -1,86 +1,114 @@
 # Chess Blunder Analyzer
 
-A Python pipeline that downloads my Chess.com games, scores every move I played with Stockfish, and finds out where, when, and why I lose games, especially games I should have won.
+A Python project that analyzes my Chess.com games using Stockfish to figure out where I make mistakes, why I lose games, and what I need to improve.
 
-I analyzed **378 of my own rapid and blitz games (12,245 moves)**. The biggest surprise: my problem isn't the clock or playing too fast. It's tactical safety in winning positions.
+I analyzed **378 of my own rapid and blitz games, covering 12,245 moves**. I originally wanted to see whether I was losing because I played too quickly or struggled with time management. Instead, I found something different: my biggest weakness is making tactical mistakes in positions where I'm already winning.
 
-## Key findings
+## Key Findings
 
-**1. I fail to convert a lot of winning positions.**
-In 289 games I reached a clearly winning position (Stockfish eval of +3 pawns or better). I won 59% of them, drew 6%, and lost 36%.
+**1. I struggle to turn winning positions into wins.**
 
-**2. The cause is mostly tactics, not time.**
-Of the 119 games I didn't win after being ahead:
+In 289 games, I reached a position where Stockfish gave me an advantage of at least 3 pawns. However, I only won 59% of those games. I drew 6% and actually lost 36% despite having a significant advantage.
+
+**2. Most of my losses come down to tactical mistakes, not the clock.**
+
+I looked at the turning point in the 119 games where I failed to win after reaching a winning position. Here's what I found:
 
 | What happened at the turning point | Games |
-|---|---|
+|---|---:|
 | Hung a piece | 29 |
 | Missed a capture or tactic | 25 |
 | Allowed checkmate | 6 |
 | Missed a mate | 1 |
-| Other big mistake (not classified automatically) | 55 |
+| Other major mistake | 55 |
 | Lost on time while winning | 2 |
 | Drew while still better | 1 |
 
-About half (61 of 119) were hung pieces, missed captures, or allowed or missed mates. Only 2 were lost on time.
+In 61 of these 119 games, I either hung a piece, missed a tactical opportunity, or allowed or missed checkmate. Only 2 games were lost on time.
 
 ![How wins slip away](charts/8_how_wins_slip_away.png)
 
-**3. Playing fast is not the problem.**
-I tested the idea that I rush when I'm ahead:
-- I am not clearly faster when winning. In blitz the gap is about 0.6 seconds per move (and only after removing captures); in rapid there's no clear difference.
-- When winning, my *faster* moves blunder **less**: 13.9% vs 24.0% in blitz, and 11.6% vs 25.7% in rapid.
+**3. Playing too fast isn't necessarily my problem.**
 
-My interpretation (a hypothesis, not proven): the moves I think longest about are in the most complicated positions, which are the hardest to get right. The fix is not "slow down." It's a better checking habit.
+I wanted to test whether I tend to rush my moves when I'm ahead. Surprisingly, the data didn't really support that idea.
+
+- I don't consistently play faster when winning. In blitz, the difference is only about 0.6 seconds per move (after removing captures), and in rapid there isn't a clear difference.
+- More surprisingly, my faster moves actually result in fewer blunders when I'm winning. In blitz, the blunder rate is 13.9% for faster moves compared to 24.0% for slower moves. In rapid, it's 11.6% compared to 25.7%.
+
+One possible explanation is that I spend more time thinking in complicated positions, which are naturally harder to play correctly. This is only a hypothesis, since the data can't prove why this happens.
+
+Rather than simply telling myself to slow down, I think I need to develop a better habit of checking for my opponent's threats before making a move.
 
 ![Time spent by position](charts/9_speed_when_winning.png)
 
-**4. Other patterns**
-- Blunders are twice as frequent when I'm winning (17.2 per 100 moves) as when the position is equal (8.6). Part of this is mechanical, since there is more eval to lose when ahead.
-- The middlegame is the riskiest phase (15.3 blunders per 100 moves vs 8.2 in the endgame), and queen moves are the riskiest piece (15.0).
-- Time pressure matters, but less than the tactics: with under 10% of my clock left I blunder 14.6 per 100 moves, vs about 10 to 12 otherwise.
+**4. Some other interesting patterns**
 
-**5. Progress over time**
-My average blitz rating rose from about 905 to 1045 while my blitz blunder rate went from 10.5 to 8.3 per 100 moves. In rapid, my blunder rate went from 17.0 to 12.1 while my rating moved from about 727 to 750. Statistically, both blunder-rate changes are within the noise, so I can't claim they caused the rating gains.
+- I blunder about twice as often when I'm winning (17.2 blunders per 100 moves) as when the position is equal (8.6). Some of this is expected because there's more evaluation to lose when I'm ahead.
+- The middlegame is where I make the most mistakes, with 15.3 blunders per 100 moves compared to 8.2 in the endgame. Queen moves are also particularly risky, with a rate of 15.0.
+- Time pressure does have an effect. When I have less than 10% of my clock remaining, I average 14.6 blunders per 100 moves, compared to around 10–12 otherwise.
+
+**5. How my chess has changed over time**
+
+My blitz rating increased from around 905 to 1045, while my blunder rate dropped from 10.5 to 8.3 per 100 moves.
+
+In rapid, my blunder rate went from 17.0 to 12.1, while my rating increased from around 727 to 750.
+
+These changes are encouraging, but the statistical uncertainty is large enough that I can't confidently say the improvements in my blunder rate caused my rating gains.
 
 ![Progress over time](charts/6_blunders_over_time.png)
 
-## How it works
+## How the Project Works
 
-| Script | What it does |
+I split the project into five Python scripts, each handling a different part of the analysis.
+
+| Script | Purpose |
 |---|---|
-| `fetch_games.py` | Downloads all my games from the Chess.com API and tags them by time control |
-| `analyze_games.py` | Runs Stockfish on every position and scores each move I played |
-| `make_charts.py` | Builds the charts and a plain-English findings summary |
-| `turning_point.py` | For games I didn't win from a winning position, finds the move where the win slipped away and classifies the mistake |
-| `speed_check.py` | Tests whether I play faster when winning, and whether speed costs me |
+| `fetch_games.py` | Downloads my Chess.com games through the API and separates them by time control. |
+| `analyze_games.py` | Runs Stockfish on every position and measures how much each of my moves differs from the engine's best move. |
+| `make_charts.py` | Generates the charts and summarizes the main findings. |
+| `turning_point.py` | Finds the move where I lost my advantage in games I failed to win and identifies the type of mistake. |
+| `speed_check.py` | Compares how quickly I play in different positions and whether faster moves lead to more blunders. |
 
-## Method and definitions
+## Methodology
 
-- **Data:** 1,821 games downloaded; 929 were standard chess (the rest were bughouse and other variants, which I excluded). I analyzed the 378 rapid and blitz games. Bullet is not included yet.
-- **Engine:** Stockfish 19 at depth 12.
-- **Centipawn loss:** how much worse my move was than Stockfish's best move, in hundredths of a pawn.
-- **Labels:** inaccuracy = 50+ centipawns lost, mistake = 100+, **blunder = 200+**.
-- **Eval cap:** evaluations are capped at ±1000 centipawns, mates included, so already-decided positions don't inflate the numbers.
-- **"Winning":** eval of +3 pawns or better (+1.5 for the speed check).
-- **Turning point:** the move with my biggest single drop between the last time I was clearly winning and the moment the advantage was gone.
-- **Mistake types** (hung a piece, allowed mate, etc.) are detected by replaying the game and looking at the opponent's actual next move.
-- **Uncertainty:** the progress and speed charts show approximate 95% ranges, and categories with too few moves are left out.
+Here are some of the main details behind the analysis:
+
+- **Data:** I downloaded 1,821 games. Of those, 929 were standard chess games; the rest were variants like bughouse, which I excluded. I ultimately analyzed 378 rapid and blitz games. Bullet games aren't included yet.
+- **Engine:** Stockfish 19, running at depth 12.
+- **Centipawn loss:** Measures how much worse my move was compared to Stockfish's best move, with 100 centipawns equal to one pawn.
+- **Move classifications:** An inaccuracy is 50+ centipawns lost, a mistake is 100+, and a blunder is 200+.
+- **Evaluation cap:** Engine evaluations are capped at ±1,000 centipawns, including mate evaluations, to prevent already-decided positions from skewing the results.
+- **Winning position:** An evaluation of +3 pawns or better (+1.5 for the speed analysis).
+- **Turning point:** The move with the largest evaluation drop between the last clearly winning position and the point where I lost that advantage.
+- **Mistake classification:** Categories like hanging a piece or allowing checkmate are identified by replaying the game and checking what the opponent actually did next.
+- **Statistical uncertainty:** The progress and speed charts include approximate 95% uncertainty ranges. Categories with too few moves are excluded.
 
 ## Limitations
 
-- About 46% of turning points ended up as "other big mistake." I'd need to review those games by hand to understand them.
-- "Hung a piece" and "allowed checkmate" only count blunders the opponent punished immediately, so they slightly undercount.
-- Depth 12 is fast but not perfect in sharp tactical positions.
-- The speed analysis can't separate "hard position" from "fast move," so the explanation in finding 3 is a hypothesis.
-- Opening results had too few games per opening to draw conclusions.
-- This is one player's data (mine), so the patterns may not generalize.
+There are a few things to keep in mind when interpreting these results:
 
-## What I'm doing next
+- Around 46% of turning points were classified as "other major mistake." I'd need to manually review those games to understand exactly what went wrong.
+- Hanging a piece and allowing checkmate are only counted when the opponent immediately punishes the mistake, so these categories likely underestimate how often they happen.
+- Stockfish at depth 12 is relatively fast, but it can still miss things in complicated tactical positions.
+- The speed analysis can't distinguish between a difficult position causing a slower move and a slower move causing a mistake. That's why my explanation for the speed results is only a hypothesis.
+- There weren't enough games in individual openings to draw meaningful conclusions.
+- This analysis only looks at my own games, so the results shouldn't automatically be applied to other players.
 
-I'm going to test whether a checklist actually helps. Before each move when I'm ahead, I'll ask: *What can my opponent capture, check, or attack after this move?* After about 50 games using it, I'll re-run the pipeline on just the new games and compare how often I convert winning positions and how often I hang pieces or miss tactics. I'll add the results here.
+## What's Next?
 
-## Running it yourself
+The biggest thing I want to work on is converting winning positions. Based on these results, I think developing a consistent habit of checking for threats could make a real difference.
+
+I'm going to test this by using a simple checklist before every move when I'm ahead:
+
+*What can my opponent capture, check, or attack after I make this move?*
+
+After playing around 50 games with this habit, I'll run the analysis again on those games and compare the results. In particular, I want to see whether I convert more winning positions and make fewer mistakes like hanging pieces or missing tactics.
+
+I'll add those results here once I have them.
+
+## Running the Project
+
+If you want to run the project yourself, here's how to get started:
 
 ```bash
 python3 -m venv .venv
@@ -88,13 +116,21 @@ source .venv/bin/activate
 python -m pip install requests pandas python-chess matplotlib
 
 python fetch_games.py YOUR_CHESSCOM_USERNAME
-python analyze_games.py --limit 5     # quick test first
-python analyze_games.py               # rapid + blitz; add --time-classes bullet for bullet
+python analyze_games.py --limit 5     # Quick test first
+python analyze_games.py               # Rapid + blitz
 python make_charts.py
 python turning_point.py
 python speed_check.py
 ```
 
-You'll need Stockfish installed (`brew install stockfish` on a Mac). `analyze_games.py` looks for it at `/opt/homebrew/bin/stockfish` by default; use `--engine /path/to/stockfish` if yours is elsewhere. Open the first line of `fetch_games.py` and put your own email in the `User-Agent` header, because Chess.com asks API users to identify themselves.
+You'll also need Stockfish installed. On a Mac, you can install it with:
 
-**Built with:** Python, pandas, python-chess, Stockfish, matplotlib
+```bash
+brew install stockfish
+```
+
+By default, `analyze_games.py` looks for Stockfish at `/opt/homebrew/bin/stockfish`. If it's installed somewhere else, you can specify its location with `--engine /path/to/stockfish`.
+
+One other thing: Chess.com asks API users to identify themselves, so you'll need to update the `User-Agent` header on the first line of `fetch_games.py` with your own email address.
+
+**Built with:** Python, pandas, python-chess, Stockfish, and matplotlib.
