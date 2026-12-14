@@ -1,0 +1,20 @@
+DOES HE PLAY FASTER WHEN WINNING?
+(Middlegame moves with at least 25% of the clock left; 'winning' = eval +1.5 or better, 'losing' = -1.5 or worse.)
+
+BLITZ
+- winning median 2.8s (n=1235) | equal median 3.1s (n=572) | losing median 2.7s (n=912)
+- Winning vs equal, all moves: -0.3s per move (95% range -0.8s to +0.1s): no clear difference (the range includes zero).
+- Winning vs equal, excluding captures: -0.6s per move (95% range -1.2s to -0.2s): he IS faster when winning (the range is entirely below zero).
+- When winning, moves faster than his typical 2.8s blunder 13.9% of the time (n=610) vs 24.0% for slower moves (n=625): a gap of -10.1 points that is likely real.
+
+RAPID
+- winning median 4.0s (n=1003) | equal median 4.1s (n=526) | losing median 4.2s (n=832)
+- Winning vs equal, all moves: -0.1s per move (95% range -0.7s to +0.7s): no clear difference (the range includes zero).
+- Winning vs equal, excluding captures: +0.6s per move (95% range -0.2s to +1.4s): no clear difference (the range includes zero).
+- When winning, moves faster than his typical 4.1s blunder 11.6% of the time (n=508) vs 25.7% for slower moves (n=495): a gap of -14.0 points that is likely real.
+
+HOW TO READ THIS
+- Faster-when-winning shows up clearly in 0 of 2 time controls tested.
+- Moves in winning positions are often simpler (recaptures, forced replies), which makes them quicker for anyone, so a speed gap alone doesn't prove he is careless.
+- The fast-vs-slow blunder comparison is the stronger test, but it can also be fooled: hard moves take longer and are harder to get right. Treat it as a hint, not proof.
+- The real test is behavioral: if he adds a 'slow down when ahead' habit and these numbers change in future games, that is the evidence.
